@@ -1,7 +1,3 @@
-## Ing en sistemas computaciones en la UCC
+## Software Developer
 
-#### ✨ Gustos -
-- Me gustan las 🍉 y los dias de norte.
-
-#### 🚀 Weas -
-- Actualmente trabajando en el desarrollo de aplicaciones web.
+Currently on data since master
